@@ -1,1 +1,181 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:type" content="article" />
+
+    
+    <title name="pageTitle"></title>
+    <meta name="author" content="" />
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta name="og:title" property="og:title" content="" />
+    <meta name="og:description" property="og:description" content="" />
+    <meta name="og:image" property="og:image" content="" />
+    <meta name="twitter:title" content="" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Pazly Colors -->
+    <link rel="stylesheet" href="https://pazly.dev/colors/gradients.css" />
+    <link rel="stylesheet" href="https://pazly.dev/colors/backgrounds.css" />
+    <link rel="stylesheet" href="https://pazly.dev/colors/text.css" />
+    <link rel="stylesheet" href="https://pazly.dev/colors/border.css" />
+    <style>
+    body { overflow-x: hidden; }
+    h1, h2, h3, h4, h5, h6 { line-height:1.3 !important; }
+    ol { list-style-type: decimal !important; padding-left: 1em !important; }
+    ul { list-style-type: disc !important; padding-left: 1em !important; }
+    .stretchToScreen { width:100vw; height:100vh; }
+    </style>
+
+    <!-- Fontswesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"></script>
+</head>
+
+<body class="m-0 p-0 stretchToScreen">
+
+<!-- Pazly Custom Background-->
+<section id="pazly-page-background" class="fixed m-0 p-0 stretchToScreen">
+    <img class="w-full h-full object-cover object-center" loading="lazy" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAA1JREFUGFdj+P///38ACfsD/QVDRcoAAAAASUVORK5CYII=" />
+</section>
+      
+
+<!-- Pazly Blocks Come Here -->
+<section id="pazly-template-set" class="absolute top-0  m-0 p-0 stretchToScreen">
+<section xmlns="http://www.w3.org/1999/xhtml"  class="text-p-gray-700 bg-white">
+    <div  class="container mx-auto flex py-16 px-5 md:flex-row flex-col-reverse items-center">
+        <div  class="w-full md:w-8/12 lg:w-6/12 xl:w-6/12 w-5/6 text-center">
+            <img pazly-editable="src block"  class="inline-flex object-cover object-center rounded-lg" alt="hero" src="https://images.unsplash.com/photo-1590682938041-62d55610ee50?ixlib=rb-1.2.1&amp;ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTk3fHxmYWNlfGVufDB8fDB8d2hpdGV8&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=60" />
+        </div>
+        <div  class="w-full md:w-8/12 lg:w-6/12 xl:w-6/12 px-3 md:px-6 md:text-left mb-16 md:mb-0 items-center text-center">
+            <div  class="w-full mb-4 py-2">
+                <h1 pazly-editable="innerHTML clone"  class="font-semibold whitespace-pre-line text-6xl font-sans text-black">welcome to airdrop </h1>
+            </div>
+            <p pazly-editable="innerHTML"  class="mb-8 leading-relaxed whitespace-pre-line text-black text-2xl md:text-4xl">Passionate about understanding people </p>
+            <div  class="flex flex-col md:flex-row justify-center  md:justify-start">
+            <a pazly-editable="innerHTML href bg clone"  class="mx-1 font-bold px-6 py-4 rounded outline-none focus:outline-none mr-1 mb-1 uppercase text-sm shadow hover:shadow-lg whitespace-pre-line text-p-blue-300 bg-p-truegray-100" style="transition:all .15s ease" target="_blank">Follow me <i  class="fab fa-twitter"></i></a>
+            
+            <a pazly-editable="innerHTML href bg clone"  class="mx-1 font-bold px-6 py-4 rounded outline-none focus:outline-none mr-1 mb-1 uppercase text-sm shadow hover:shadow-lg whitespace-pre-line text-p-red-300 bg-p-truegray-100" style="transition:all .15s ease" target="_blank">watch my work <i  class="fab fa-youtube"></i></a></div>
+        </div>
+    </div>
+</section>
+<section xmlns="http://www.w3.org/1999/xhtml"  class="text-p-gray-700 bg-white">
+    <div  class="container mx-auto flex p-5 md:flex-row flex-col items-center">
+        <div  class="w-full md:w-1/3 px-3 md:px-6  md:text-left  md:mb-0 items-center text-center">
+            
+            <h1 pazly-editable="innerHTML"  class="font-semibold mb-4 text-2xl whitespace-pre-line text-black">asking about details </h1>
+            <p pazly-editable="innerHTML"  class="leading-relaxed text-xs whitespace-pre-line text-black">
+</p>     
+        </div>
+        <div  class="w-full md:w-1/3 px-3 md:px-6  md:text-left  md:mb-0 items-center text-center">
+            
+            <h1 pazly-editable="innerHTML"  class="font-semibold mb-4 text-2xl whitespace-pre-line text-black">question government </h1>
+            <p pazly-editable="innerHTML"  class="leading-relaxed text-xs whitespace-pre-line text-black">
+</p>
+        </div>
+        <div  class="w-full md:w-1/3 px-3 md:px-6  md:text-left  md:mb-0 items-center text-center">
+            
+            <h1 pazly-editable="innerHTML"  class="font-semibold mb-4 text-2xl whitespace-pre-line text-black"> action planing </h1>
+            <p pazly-editable="innerHTML"  class="leading-relaxed text-xs whitespace-pre-line text-black">
+</p> 
+        </div>
+    </div>
+</section>
+<section xmlns="http://www.w3.org/1999/xhtml"  class="w-full bg-white"> 
+    <div  class="container mx-auto flex justify-center text-center py-4 px-16">
+        <h1 pazly-editable="innerHTML"  class="w-full text-6xl text-center font-semibold px-2 whitespace-pre-line text-black">teaching others </h1>
+    </div>
+</section>
+<section xmlns="http://www.w3.org/1999/xhtml"  class="w-full bg-p-gray-100 py-16">
+    <div  class="container mx-auto flex flex-col-reverse lg:flex-row items-center">
+        <div  class="w-10/12 lg:w-1/2 px-4 lg:px-12">
+            <h6 pazly-editable="innerHTML"  class="w-full text-4xl mb-3 font-semibold">Explore the possibilities. Get inspired by success stories.</h6>
+            <p pazly-editable="innerHTML"  class="w-full mb-4 text-lg text-p-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+        <div  class="w-full flex flex-col lg:w-1/2 px-4 items-center py-6">
+            <style> .videoWrapper { width: 100%; min-height: 355px; height: 100%; overflow: hidden; position: relative; } .videoWrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; } </style>
+            
+        </div>
+    </div>
+</section>
+<section xmlns="http://www.w3.org/1999/xhtml"  class="w-full py-16 bg-p-bluegray-50">
+    <div  class="container mx-auto flex flex-col-reverse md:flex-row items-center">
+        <div  class="w-10/12 md:w-2/3 px-4">
+            <img pazly-editable="src"  class="w-full" src="https://pazly.dev/images/process-1.png" />
+            <h6 pazly-editable="innerHTML"  class="text-4xl mb-3 font-semibold whitespace-pre-line text-left">Our process: 4 steps to success</h6>
+            <p pazly-editable="innerHTML"  class="mb-4 text-lg whitespace-pre-line text-p-black text-left">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+        <div  class="w-full flex flex-col md:w-1/3 px-4 items-center">
+            <div  class="px-4  my-6 text-center max-w-sm">
+                <div pazly-editable="block bg"  class="text-left max-w-sm rounded overflow-hidden shadow-lg my-4 py-2 text-p-gray-100 bg-p-teal-700">
+                    <p pazly-editable="innerHTML"  class="text-p-red-300 uppercase px-6 py-4 whitespace-pre-line">About us</p>
+                    <div  class="px-6">
+                        <h1 pazly-editable="innerHTML"  class="font-bold text-2xl mb-4 whitespace-pre-line">We design and build digital products that meet and exceed your client's needs. 
+
+Our business is your success.</h1>
+                        <div  class="w-full text-center py-4">
+                            <a pazly-editable="innerHTML href bg" href=" " target="_blank "  class="inline-flex font-bold px-6 py-4 rounded outline-none focus:outline-none mr-1 mb-1 uppercase text-sm shadow hover:shadow-lg whitespace-pre-line text-p-black bg-white">Learn more</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section xmlns="http://www.w3.org/1999/xhtml"  class="w-full bg-white py-16">
+    <div  class="container mx-auto flex flex-col-reverse md:flex-row items-center">
+        <div  class="w-full flex flex-col md:w-1/2 px-4 items-center">
+            <div pazly-editable="block bg"  class="relative flex flex-col max-w-sm break-words w-full mb-6 shadow-lg rounded-lg mr-auto ml-auto">
+                <img pazly-editable="src" src="https://pazly.dev/images/podcast-card1.png"  class="w-full align-middle rounded-t-lg" />
+                <style> .podcastWrapper iframe {padding: 20px; } </style>
+                <blockquote pazly-editable="bg iframe"  class="relative text-p-blue-900 z-10"> <iframe width="100%" height="180" frameborder="no" scrolling="no" seamless src="https://share.transistor.fm/e/cf7d5af6"  class></iframe> </blockquote>
+            </div>
+            <p pazly-editable="innerHTML"  class="mb-4 text-lg text-p-gray-600">by indiehackers.com</p>
+        </div>
+        <div  class="w-10/12 md:w-1/2 px-4 md:px-12">
+            <h6 pazly-editable="innerHTML"  class="text-4xl mb-3 font-semibold">Get Inspired: Validating and Building Your Ideas Without Code with Bram Kanstein of No-Code MVP</h6>
+            <p pazly-editable="innerHTML"  class="mb-4 text-lg text-p-gray-600">Bram Kanstein (@bramk) has more experience validating, building, and launching online products than almost anyone, and more success than most. One of his earlier creations, Startup Stash, still retains its title as the most-upvoted Product Hunt submission of all time. Today, Bram spends just as much time teaching others as he does making himself. In this episode, Bram and I talk about the importance of being an early adopter, the best strategies for finding new ideas, and why "mindset" is the first thing he teaches in his new course, No-Code MVP.</p>
+        </div>
+    </div>
+</section>
+</section>
+<!-- Pazly Blocks Ends Here -->
+
+<!-- Pazly Scripts Start Here -->
+<section id="pazly-scripts-set" class="m-0 p-0 w-0 h-0">
+        <!-- Smooth scrolling -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script>
+    // handle links with @href started with '#' only
+    $(document).on('click', 'a[href^="#"]', function(e) {
+        // target element id
+        var id = $(this).attr('href');
+    
+        // target element
+        var $id = $(id);
+        if ($id.length === 0) {
+            return;
+        }
+    
+        // prevent standard hash navigation (avoid blinking in IE)
+        e.preventDefault();
+    
+        // top position relative to the document
+        var pos = $id.offset().top;
+    
+        // animated top scrolling
+        $('body, html').animate({scrollTop: pos});
+    });
+</script>
+</section>
+        
+</body>
+</html>
+            
